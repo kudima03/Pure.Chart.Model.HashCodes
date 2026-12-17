@@ -11,7 +11,7 @@ public sealed record ChartHashTests
     public void Determined()
     {
         Assert.Equal(
-            "C9925DD52F84A3EE886562FDEDFEC4D535DB5A843D2B4E9933F0C9D300202368",
+            "465BF5DB60CAA08B70B6E96420846B8BBD12C8601630A772CE49F474227AC6EF",
             new HexString(
                 new ChartHash(
                     new Chart(
@@ -25,13 +25,15 @@ public sealed record ChartHashTests
                                 new String("wesdoijf"),
                                 new String("sdnijkufv"),
                                 new String("qwmkioda"),
-                                new String("solid")
+                                new String("solid"),
+                                new String("#1F77B4")
                             ),
                             new FakeChartSeries(
                                 new String("dfjuipovb"),
                                 new String("qwnbhjklde"),
                                 new String("fdvjbkgio"),
-                                new String("dashed")
+                                new String("dashed"),
+                                new String("#FF7F0E")
                             ),
                         ]
                     )
@@ -55,13 +57,15 @@ public sealed record ChartHashTests
                         new String("wesdoijf"),
                         new String("sdnijkufv"),
                         new String("qwmkioda"),
-                        new String("solid")
+                        new String("solid"),
+                        new String("#1F77B4")
                     ),
                     new FakeChartSeries(
                         new String("dfjuipovb"),
                         new String("qwnbhjklde"),
                         new String("fdvjbkgio"),
-                        new String("dashed")
+                        new String("dashed"),
+                        new String("#FF7F0E")
                     ),
                 ]
             )
@@ -75,7 +79,7 @@ public sealed record ChartHashTests
         }
 
         Assert.Equal(
-            "C9925DD52F84A3EE886562FDEDFEC4D535DB5A843D2B4E9933F0C9D300202368",
+            "465BF5DB60CAA08B70B6E96420846B8BBD12C8601630A772CE49F474227AC6EF",
             Convert.ToHexString([.. bytes])
         );
     }

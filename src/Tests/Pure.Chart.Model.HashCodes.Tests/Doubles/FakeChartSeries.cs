@@ -9,13 +9,15 @@ internal sealed record FakeChartSeries : IChartSeries
         IString legend,
         IString xAxisSource,
         IString yAxisSource,
-        IString lineType
+        IString lineType,
+        IString color
     )
     {
         Legend = legend;
         XAxisSource = xAxisSource;
         YAxisSource = yAxisSource;
         LineType = lineType;
+        Color = color;
     }
 
     public IString Legend { get; }
@@ -25,4 +27,6 @@ internal sealed record FakeChartSeries : IChartSeries
     public IString YAxisSource { get; }
 
     public IString LineType { get; }
+
+    public IString Color { get; }
 }
