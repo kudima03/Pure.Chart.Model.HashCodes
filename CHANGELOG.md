@@ -6,6 +6,16 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [0.1.0-preview.3.0.0] — 2026-12-17
+
+### Changed
+- **`ChartSeriesHash`** now also hashes the series `Color` (a `#RRGGBB` hex
+  string), concatenated right after `LineType`. Hash values of every
+  `ChartSeriesHash`, and of every `ChartHash` containing series, change
+  accordingly.
+- Bumped `Pure.Chart.Model.Abstractions` dependency to
+  `0.1.0-preview.3.0.0`, where `IChartSeries` gained `Color`.
+
 ## [0.1.0-preview.2.1.0] — 2026-11-11
 
 ### Added
