@@ -11,14 +11,15 @@ public sealed record ChartSeriesHashTests
     public void Determined()
     {
         Assert.Equal(
-            "58BD5668305D6F7B6E2C880D34B307EE60CE1C3DFBFB3DA3C8E2DA87999E62CA",
+            "CE839D42389896246FA13A210AA37BE3F9FBC787D9E8CCC0865EE57FDA59630E",
             new HexString(
                 new ChartSeriesHash(
                     new FakeChartSeries(
                         new String("rtfgnbhju"),
                         new String("efrhisuyodn"),
                         new String("dfvbjnkhil"),
-                        new String("dashed")
+                        new String("dashed"),
+                        new String("#1F77B4")
                     )
                 )
             ).TextValue
@@ -35,7 +36,8 @@ public sealed record ChartSeriesHashTests
                         new String("rtfgnbhju"),
                         new String("efrhisuyodn"),
                         new String("dfvbjnkhil"),
-                        new String("solid")
+                        new String("solid"),
+                        new String("#1F77B4")
                     )
                 )
             ).TextValue,
@@ -45,7 +47,37 @@ public sealed record ChartSeriesHashTests
                         new String("rtfgnbhju"),
                         new String("efrhisuyodn"),
                         new String("dfvbjnkhil"),
-                        new String("dotted")
+                        new String("dotted"),
+                        new String("#1F77B4")
+                    )
+                )
+            ).TextValue
+        );
+    }
+
+    [Fact]
+    public void ColorAffectsHash()
+    {
+        Assert.NotEqual(
+            new HexString(
+                new ChartSeriesHash(
+                    new FakeChartSeries(
+                        new String("rtfgnbhju"),
+                        new String("efrhisuyodn"),
+                        new String("dfvbjnkhil"),
+                        new String("dashed"),
+                        new String("#1F77B4")
+                    )
+                )
+            ).TextValue,
+            new HexString(
+                new ChartSeriesHash(
+                    new FakeChartSeries(
+                        new String("rtfgnbhju"),
+                        new String("efrhisuyodn"),
+                        new String("dfvbjnkhil"),
+                        new String("dashed"),
+                        new String("#FF7F0E")
                     )
                 )
             ).TextValue
@@ -60,7 +92,8 @@ public sealed record ChartSeriesHashTests
                 new String("rtfgnbhju"),
                 new String("efrhisuyodn"),
                 new String("dfvbjnkhil"),
-                new String("dashed")
+                new String("dashed"),
+                new String("#1F77B4")
             )
         );
 
@@ -72,7 +105,7 @@ public sealed record ChartSeriesHashTests
         }
 
         Assert.Equal(
-            "58BD5668305D6F7B6E2C880D34B307EE60CE1C3DFBFB3DA3C8E2DA87999E62CA",
+            "CE839D42389896246FA13A210AA37BE3F9FBC787D9E8CCC0865EE57FDA59630E",
             Convert.ToHexString([.. bytes])
         );
     }
