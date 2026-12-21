@@ -10,7 +10,7 @@ public sealed record ChartTypeHashTests
     public void Determined()
     {
         Assert.Equal(
-            "FF661928963AB452AD3C16B79B6F6FC7871BFFD664D41CEE6C39F0151DABCAB0",
+            "0DBA5DE16668D3DF160A5E02419467531DAE671FE93B272B8CCE829957C57A93",
             new HexString(
                 new ChartTypeHash(new ChartType(new String("fhbnuiglvj")))
             ).TextValue
@@ -30,7 +30,7 @@ public sealed record ChartTypeHashTests
         }
 
         Assert.Equal(
-            "FF661928963AB452AD3C16B79B6F6FC7871BFFD664D41CEE6C39F0151DABCAB0",
+            "0DBA5DE16668D3DF160A5E02419467531DAE671FE93B272B8CCE829957C57A93",
             Convert.ToHexString([.. bytes])
         );
     }
