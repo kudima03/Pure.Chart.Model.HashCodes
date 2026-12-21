@@ -11,7 +11,7 @@ public sealed record ChartSeriesHashTests
     public void Determined()
     {
         Assert.Equal(
-            "CE839D42389896246FA13A210AA37BE3F9FBC787D9E8CCC0865EE57FDA59630E",
+            "B1F11A38984E09CA738BD15394E7406151264AA63019F4AE021700154DDB2FE6",
             new HexString(
                 new ChartSeriesHash(
                     new FakeChartSeries(
@@ -105,7 +105,7 @@ public sealed record ChartSeriesHashTests
         }
 
         Assert.Equal(
-            "CE839D42389896246FA13A210AA37BE3F9FBC787D9E8CCC0865EE57FDA59630E",
+            "B1F11A38984E09CA738BD15394E7406151264AA63019F4AE021700154DDB2FE6",
             Convert.ToHexString([.. bytes])
         );
     }

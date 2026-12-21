@@ -6,6 +6,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Unreleased]
+
+### Changed
+- **Breaking:** `Pure.HashCodes` dependency bumped to `3.0.0`, which hashes
+  strings as UTF-16 little-endian code units and gives aggregated hashes a
+  type prefix. Hash values of every `AxisHash`, `ChartTypeHash`,
+  `ChartSeriesHash` and `ChartHash` change. Persisted hashes must be
+  recomputed. Compare hashes byte by byte with `SequenceEqual`.
+
 ## [0.1.0-preview.3.0.0] — 2026-12-17
 
 ### Changed

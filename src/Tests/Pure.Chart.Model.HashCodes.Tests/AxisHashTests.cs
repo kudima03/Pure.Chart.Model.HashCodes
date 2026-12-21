@@ -10,7 +10,7 @@ public sealed record AxisHashTests
     public void Determined()
     {
         Assert.Equal(
-            "DDCDC18D002659E4FDCD79256F691AC682326FA077D9E18D0F9696D09A3ADD31",
+            "3521D3DEBC7CC072B6E89424E953886027D7BF9EEB39B46471835ED655CA6B7E",
             new HexString(new AxisHash(new Axis(new String("fhbnuiglvj")))).TextValue
         );
     }
@@ -28,7 +28,7 @@ public sealed record AxisHashTests
         }
 
         Assert.Equal(
-            "DDCDC18D002659E4FDCD79256F691AC682326FA077D9E18D0F9696D09A3ADD31",
+            "3521D3DEBC7CC072B6E89424E953886027D7BF9EEB39B46471835ED655CA6B7E",
             Convert.ToHexString([.. bytes])
         );
     }
